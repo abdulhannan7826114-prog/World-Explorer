@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "A production-ready React app that consumes the REST Countries API with loading, error, and search states.",
-  "homepage": "https://abdulhannan7826114.github.io/world-explorer"
+  "homepage": "https://github.com/abdulhannan7826114-prog/World-Explorer"
   "author": "Your Name",
   "license": "MIT",
   "scripts": {
