@@ -3,8 +3,8 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "A production-ready React app that consumes the REST Countries API with loading, error, and search states.",
-  "homepage": "https://github.com/abdulhannan7826114-prog/World-Explorer"
+  "description": "A production-ready React app that consumes the REST Countries API",
+  "homepage": "https://github.com/abdulhannan7826114-prog/world-explorer",
   "author": "Your Name",
   "license": "MIT",
   "scripts": {
